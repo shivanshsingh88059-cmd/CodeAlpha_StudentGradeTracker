@@ -18,10 +18,28 @@ This is a Java project I made as part of my CodeAlpha internship. It helps teach
 # Technologies Used
 
 Java
+
 ArrayList
+
 File Handling
+
 VS Code
+
 JDK 26
+
+# Project Screenshots
+
+## Main Menu
+
+![Main Menu](screenshots/main-menu.png)
+
+## Student Records
+
+![Student Records](screenshots/student-records.png)
+
+## Class Summary Report
+
+![Class Report](screenshots/class-report.png)
 
 # Project Files
 
@@ -34,8 +52,6 @@ GradeTracker.java - Manages student records and class results.
 StorageManager.java - Saves and loads student data.
 
 # How to Run
-
-First, open the project folder in the terminal.
 
 Compile the files:
 
